@@ -23,19 +23,6 @@ O progresso fica salvo no navegador (localStorage). *Refazer este simulado* apag
 
 Não precisa de build nem de servidor: basta abrir o `index.html` no navegador.
 
-## Publicar no GitHub Pages
-
-1. Crie um repositório vazio no GitHub e, dentro desta pasta, rode:
-   ```bash
-   git init -b main
-   git add .
-   git commit -m "Simulados de SO: quiz interativo e simulado unificado"
-   git remote add origin https://github.com/<seu-usuario>/<nome-do-repo>.git
-   git push -u origin main
-   ```
-2. No repositório, vá em **Settings → Pages**, em *Source* escolha **Deploy from a branch**, branch `main`, pasta `/ (root)`.
-3. O site fica em `https://<seu-usuario>.github.io/<nome-do-repo>/`. Cada simulado tem link próprio: `#s1` a `#s5` e `#unificado`.
-
 ## Estrutura
 
 ```
