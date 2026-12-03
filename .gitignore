@@ -1,0 +1,11 @@
+# PDFs dos simulados e gabaritos (material da disciplina)
+*.pdf
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/

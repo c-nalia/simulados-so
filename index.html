@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulados de Sistemas Operacionais — UNESP 2026/2</title>
+  <meta name="description" content="Quiz interativo com os simulados de Sistemas Operacionais (Aulas 1–5) e um simulado unificado, com explicação de cada alternativa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-texto">
+      <h1>Simulados de Sistemas Operacionais</h1>
+      <p>Aulas 1 a 5 (hardware, visão geral de SO, processos, threads e concorrência), UNESP Bauru, 2026/2</p>
+    </div>
+    <nav class="abas" aria-label="Escolher simulado" id="abas"></nav>
+  </header>
+
+  <div class="layout">
+    <aside class="lateral" aria-label="Folha de respostas e opções">
+      <section class="folha" aria-labelledby="folha-titulo">
+        <h2 id="folha-titulo">Folha de respostas</h2>
+        <ol class="bolhas" id="bolhas"></ol>
+        <div class="placar" id="placar" aria-live="polite"></div>
+      </section>
+
+      <section class="opcoes" aria-label="Opções">
+        <fieldset class="modo">
+          <legend>Correção</legend>
+          <label><input type="radio" name="modo" value="imediata"> Na hora, a cada questão</label>
+          <label><input type="radio" name="modo" value="prova"> No fim, como na prova</label>
+        </fieldset>
+        <label class="check"><input type="checkbox" id="embaralhar"> Embaralhar alternativas</label>
+        <fieldset class="filtro">
+          <legend>Mostrar</legend>
+          <label><input type="radio" name="filtro" value="todas"> Todas</label>
+          <label><input type="radio" name="filtro" value="erradas"> Só as erradas</label>
+          <label><input type="radio" name="filtro" value="branco"> Só as em branco</label>
+        </fieldset>
+        <div class="acoes">
+          <button type="button" class="botao primario" id="entregar">Entregar prova</button>
+          <button type="button" class="botao" id="refazer">Refazer este simulado</button>
+        </div>
+      </section>
+    </aside>
+
+    <main class="conteudo" id="conteudo">
+      <div class="cabecalho-simulado" id="cabecalho"></div>
+      <div id="questoes"></div>
+      <div class="resultado" id="resultado" hidden></div>
+    </main>
+  </div>
+
+  <footer class="rodape">
+    <p>Questões e gabaritos dos simulados disponibilizados na disciplina de Sistemas Operacionais. As explicações das alternativas erradas e o simulado unificado foram escritos a partir deles.</p>
+  </footer>
+
+  <script src="assets/js/dados/simulado-1.js"></script>
+  <script src="assets/js/dados/simulado-2.js"></script>
+  <script src="assets/js/dados/simulado-3.js"></script>
+  <script src="assets/js/dados/simulado-4.js"></script>
+  <script src="assets/js/dados/simulado-5.js"></script>
+  <script src="assets/js/dados/simulado-unificado.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
